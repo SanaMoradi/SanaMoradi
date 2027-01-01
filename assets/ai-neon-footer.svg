@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="125" viewBox="0 0 1200 125">
+<defs><linearGradient id="n"><stop stop-color="#35f4ff"/><stop offset=".5" stop-color="#8a5cff"/><stop offset="1" stop-color="#ff4fe1"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1200" height="125" rx="18" fill="#050914"/>
+<path d="M30 62H300M900 62H1170" stroke="url(#n)" stroke-width="2" filter="url(#g)"/>
+<text x="600" y="76" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" letter-spacing="2" fill="#dffaff" filter="url(#g)">THANKS FOR VISITING ✦</text>
+</svg>

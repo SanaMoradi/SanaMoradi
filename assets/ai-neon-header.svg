@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+ <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#35f4ff"/><stop offset=".52" stop-color="#8a5cff"/><stop offset="1" stop-color="#ff4fe1"/>
+ </linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+  <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+ </filter>
+</defs>
+<rect width="1200" height="300" rx="22" fill="#050914"/>
+<g opacity=".18" stroke="#36dff5" fill="none">
+ <path d="M0 70L170 20 330 90 500 25 660 95 830 30 1010 95 1200 35M0 220L180 160 350 245 520 170 700 245 880 165 1040 240 1200 180"/>
+ <path d="M170 20V160M330 90V245M500 25V170M660 95V245M830 30V165M1010 95V240"/>
+</g>
+<g fill="#38eaff" filter="url(#glow)">
+ <circle cx="170" cy="20" r="3"/><circle cx="330" cy="90" r="3"/><circle cx="500" cy="25" r="3"/>
+ <circle cx="660" cy="95" r="3"/><circle cx="830" cy="30" r="3"/><circle cx="1010" cy="95" r="3"/>
+</g>
+<path d="M45 245 H1155" stroke="url(#neon)" stroke-width="2" opacity=".8" filter="url(#glow)"/>
+<text x="600" y="115" text-anchor="middle" fill="#eafcff" font-family="Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="3" filter="url(#glow)">SANA MORADI</text>
+<text x="600" y="165" text-anchor="middle" fill="#7cefff" font-family="Arial,sans-serif" font-size="23" letter-spacing="5">AI • COMPUTER VISION • PYTHON</text>
+<text x="600" y="205" text-anchor="middle" fill="#b9a8ff" font-family="Arial,sans-serif" font-size="15" letter-spacing="3">BUILDING INTELLIGENT THINGS, ONE PROJECT AT A TIME</text>
+<rect x="28" y="28" width="1144" height="244" rx="18" fill="none" stroke="url(#neon)" stroke-width="1.5" opacity=".7"/>
+</svg>
