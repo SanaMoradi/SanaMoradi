@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="125" viewBox="0 0 1100 125">
+<title>Thanks for stopping by</title><defs><filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1100" height="125" rx="16" fill="#08050d"/><path d="M25 64 H250 M850 64 H1075" stroke="#ff4fd8" stroke-width="2" opacity=".85" filter="url(#g)"/>
+<text x="550" y="77" text-anchor="middle" font-family="Segoe Script,Brush Script MT,cursive" font-size="49" fill="#ff8de6" filter="url(#g)">Thanks for stopping by! ♡</text>
+</svg>
